@@ -1,0 +1,1 @@
+A high-level description of HelenOS booting process for the x86 architecture.
