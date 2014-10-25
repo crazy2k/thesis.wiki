@@ -19,3 +19,5 @@ When the switch is done, code in function `main_bsp_separated_stack()` starts ex
 7. Task
 8. Thread
 9. IPC
+
+After all this initalization, a kernel task is created and a thread (the `kinit` thread) is created within it. Finally, `scheduler()` is called and consequently the `kinit` thread should start running.
