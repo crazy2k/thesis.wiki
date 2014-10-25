@@ -6,4 +6,16 @@ After HelenOS option is chosen in GRUB's list, control goes to code in `kernel/a
 
 When the Multiboot-compliant GRUB makes the jump to our code, our machine has a certain state (as defined in [section 3.2 Machine state in the specification](http://www.gnu.org/software/grub/manual/multiboot/multiboot.html#Machine-state); for example, some general-purpose registers are set to specific values and machine is in protected mode). So, the first thing code under `multiboot_image_start` does is set up a new, clearly defined state. It starts by clearing the interrupt and direction flags in `EFLAGS` and then initializes `esp` and the GDT and IDT registers with values used in bootstrapping. After that, the code sets all segment registers to the same value, a selector pointing to the kernel data descriptor (indexed by `KDATA_DES`) in the GDT, except for the code segment register, which is set to a selector pointing to the kernel text descriptor (indexed by `KTEXT_DES`) via a jump.
 
-Once that is done, `cpuid` instruction is used to check whether the processor supports Page Size Extension (PSE). Depending on that, a different routine is called to create the fill the page directory and page tables and then enable paging. With paging enabled, stack is prepared in order to start calling C functions with specific parameters. The first function is `arch_pre_main()` (located in `kernel/arch/ia32/src/ia32.c`), which does x86-specific initialization (mainly, parse multiboot information and extract whatever is necessary). After that, everything's ready to call function `main_bsp()` which is where all architecture dependent code jumps to, and is in charge of calculating a the address for a new stack and switch to it.
+Once that is done, `cpuid` instruction is used to check whether the processor supports Page Size Extension (PSE). Depending on that, a different routine is called to create the fill the page directory and page tables and then enable paging. With paging enabled, stack is prepared in order to start calling C functions with specific parameters. The first function is `arch_pre_main()` (located in `kernel/arch/ia32/src/ia32.c`), which does x86-specific initialization (mainly, parse multiboot information and extract whatever is necessary). After that, everything's ready to call function `main_bsp()` (in `kernel/generic/src/main/main.c`) which is where all architecture dependent code jumps to, and is in charge of calculating the address for a new stack and then switch to it.
+
+When the switch is done, code in function `main_bsp_separated_stack()` starts executing. Here, the first thing that is done is initialize the THE structure. This structure is located at the base address of every kernel stack and contains information such as whether preemption is enabled and what are the current CPU, thread, task and address space. After this, kernel version is printed, some information is logged and then all kernel subsystems are initialized. The following are some of the most notable and are initialized in the order they are listed:
+
+1. Kernel console (if configured)
+2. Exception handling
+3. Memory management
+4. Slab allocator for cpucache (not sure what this is)
+5. CPU
+6. Scheduler
+7. Task
+8. Thread
+9. IPC
