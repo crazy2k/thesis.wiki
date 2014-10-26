@@ -1,3 +1,7 @@
+## Interesting tickets
+
+The following is a list of interesting tickets in [HelenOS' trac](http://trac.helenos.org/). Probably none of them is big or interesting enough for a thesis, but they can give me ideas for a proper topic.
+
 ### [Ticket #402: Port QEMU to HelenOS](http://trac.helenos.org/ticket/402)
 
 Interesting, but if I choose this, I think most of my work would be focused QEMU rather than on HelenOS.
@@ -12,7 +16,7 @@ Interesting.
 
 ### [Ticket #574: Add *-helenos-* target to GCC](http://trac.helenos.org/ticket/574)
 
-Doesn't look interesting.
+Looks a bit boring.
 
 ### [Ticket #11: Support PAE on ia32](http://trac.helenos.org/ticket/11)
 
