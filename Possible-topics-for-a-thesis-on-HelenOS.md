@@ -4,7 +4,7 @@ The following is a list of interesting tickets in [HelenOS' trac](http://trac.he
 
 ### [Ticket #402: Port QEMU to HelenOS](http://trac.helenos.org/ticket/402)
 
-Interesting, but if I choose this, I think most of my work would be focused QEMU rather than on HelenOS.
+Interesting, but if I choose this, I think most of my work would be focused on QEMU rather than on HelenOS.
 
 ### [Ticket #573: Port Bazaar to HelenOS](http://trac.helenos.org/ticket/573)
 
