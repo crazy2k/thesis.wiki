@@ -6,8 +6,13 @@ For this, I haven't read the whole theses; that would take too much time in this
 
 ### Bachelor theses
 
-* [HelenOS Installer](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fdt-thesis.pdf): Implement LVM.
-* [Improved VFS design for HelenOS](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fjzr-thesis.pdf): Author talks about HelenOS having flaws related to inter-process isolation. And says that after those are fixed, the implemented services could be used secure user accounts and secure environments for applications. So, two possible things to work on: HelenOS' flaws in inter-process isolation, and improvements on the VFS.
+* [HelenOS Installer](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fdt-thesis.pdf), 2014: Implement LVM.
+* [Improved VFS design for HelenOS](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fjzr-thesis.pdf), 2013: Author talks about HelenOS having flaws related to inter-process isolation. And says that after those are fixed, the implemented services could be used secure user accounts and secure environments for applications. So, two possible things to work on: HelenOS' flaws in inter-process isolation, and improvements on the VFS.
+
+### Master theses
+
+* [HelenOS VFS-FUSE connector](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fzb-thesis.pdf), 2014: It's not clear whether there's anything else FUSE-related to work on.
+* [Read-Copy-Update for HelenOS](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fah-thesis.pdf), 2013: Implement RCU-variants for specific cases. Implement hierarchical locking to make RCU's write-side more scalable.
 
 ## Interesting tickets
 
