@@ -1,12 +1,13 @@
 The idea with this page is to explore all possible thesis topics. Initially, I'll go wide, instead of deep. I want to know which broad areas I am and which ones I am not interested in enough to make a thesis about.
 
-## "Possible further work" sections in theses
+## "Possible further work" after reading theses
 
-For this, I haven't read the whole theses; that would take too much time in this stage (remember wide over deep). Instead, I only read the last part which talks specifically about possible further work.
+For this, I haven't read the whole theses; that would take too much time in this stage (remember wide over deep). Instead, I only read the last part which usually talks specifically about possible further work. Some ideas are mine and some are proposed by the theses' authors.
 
 ### Bachelor theses
 
 * [HelenOS Installer](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fdt-thesis.pdf): Implement LVM.
+* [Improved VFS design for HelenOS](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fjzr-thesis.pdf): Author talks about HelenOS having flaws related to inter-process isolation. And says that after those are fixed, the implemented services could be used secure user accounts and secure environments for applications. So, two possible things to work on: HelenOS' flaws in inter-process isolation, and improvements on the VFS.
 
 ## Interesting tickets
 
