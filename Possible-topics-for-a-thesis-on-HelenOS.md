@@ -2,26 +2,10 @@
 
 The following is a list of interesting tickets in [HelenOS' trac](http://trac.helenos.org/). Probably none of them is big or interesting enough for a thesis, but they can give me ideas for a proper topic.
 
-### [Ticket #402: Port QEMU to HelenOS](http://trac.helenos.org/ticket/402)
-
-Interesting, but if I choose this, I think most of my work would be focused on QEMU rather than on HelenOS.
-
-### [Ticket #573: Port Bazaar to HelenOS](http://trac.helenos.org/ticket/573)
-
-### [Ticket #526: Port DOSBox to HelenOS](http://trac.helenos.org/ticket/526)
-
-### [Ticket #313: Enhancement of user space debugging and observability features](http://trac.helenos.org/ticket/313)
-
-Interesting.
-
-### [Ticket #574: Add *-helenos-* target to GCC](http://trac.helenos.org/ticket/574)
-
-Looks a bit boring.
-
-### [Ticket #11: Support PAE on ia32](http://trac.helenos.org/ticket/11)
-
-This ticket is quite old. Is it still valid? Looks interesting, and having seen how neatly organized everything is in HelenOS, it isn't that scary.
-
-### [Ticket #525: Service manager](http://trac.helenos.org/ticket/525)
-
-Interesting, but seems too much on the userspace side.
+* [Ticket #402: Port QEMU to HelenOS](http://trac.helenos.org/ticket/402): Interesting, but if I choose this, I think most of my work would be focused on QEMU rather than on HelenOS.
+* [Ticket #573: Port Bazaar to HelenOS](http://trac.helenos.org/ticket/573)
+* [Ticket #526: Port DOSBox to HelenOS](http://trac.helenos.org/ticket/526)
+* [Ticket #313: Enhancement of user space debugging and observability features](http://trac.helenos.org/ticket/313): Interesting.
+* [Ticket #574: Add \*-helenos-\* target to GCC](http://trac.helenos.org/ticket/574): Looks a bit boring.
+* [Ticket #11: Support PAE on ia32](http://trac.helenos.org/ticket/11): This ticket is quite old. Is it still valid? Looks interesting, and having seen how neatly organized everything is in HelenOS, it isn't that scary.
+* [Ticket #525: Service manager](http://trac.helenos.org/ticket/525): Interesting, but seems too much on the userspace side.
