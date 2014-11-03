@@ -1,3 +1,13 @@
+The idea with this page is to explore all possible thesis topics. Initially, I'll go wide, instead of deep. I want to know which broad areas I am and which ones I am not interested in enough to make a thesis about.
+
+## "Possible further work" sections in theses
+
+For this, I haven't read the whole theses; that would take too much time in this stage (remember wide over deep). Instead, I only read the last part which talks specifically about possible further work.
+
+### Bachelor theses
+
+* [HelenOS Installer](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fdt-thesis.pdf): Implement LVM.
+
 ## Interesting tickets
 
 The following is a list of interesting tickets in [HelenOS' trac](http://trac.helenos.org/). Probably none of them is big or interesting enough for a thesis, but they can give me ideas for a proper topic.
