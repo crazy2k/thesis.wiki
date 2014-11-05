@@ -14,6 +14,7 @@ For this, I haven't read the whole theses; that would take too much time in this
 * [HelenOS VFS-FUSE connector](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fzb-thesis.pdf), 2014: It's not clear whether there's anything else FUSE-related to work on.
 * [Read-Copy-Update for HelenOS](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fah-thesis.pdf), 2013: Implement RCU-variants for specific cases. Implement hierarchical locking to make RCU's write-side more scalable.
 * [IPv6 for HelenOS](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fas-thesis.pdf), 2013: Some IPv6 features are still missing and, according to the author, should not be very complicated to implement.
+* Audio: Attack specific problems and missing features of the audio system. Port or create user applications. 
 * Graphics, 2013: Improvement to the graphics driver (direct rendering, acceleration), graphics library and  widget toolkit. Desktop environment. Platform specific improvements. Porting of existing libraries and toolkits.  
 * NUMA: Add support for NUMA architectures other than Intel/AMD. Work on different features that would make NUMA support better. Port existing parallel programming frameworks. 
 
