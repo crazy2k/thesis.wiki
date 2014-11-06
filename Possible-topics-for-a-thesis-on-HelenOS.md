@@ -1,5 +1,41 @@
 The idea with this page is to explore all possible thesis topics. Initially, I'll go wide, instead of deep. I want to know which broad areas I am and which ones I am not interested in enough to make a thesis about.
 
+## Summary
+
+Topic                        | Promising | Not promising
+:----------------------------|:---------:|:------------:
+**Process Management**       |           |
+Improve interproc. isolation | x         |
+**Filesystem**               |           |
+Improve VFS                  | x         |
+**Disk**                     |           |
+Implement LVM                | x         |
+**FUSE**                     |           | x
+**Memory**                   |           |
+Implement RCU-variants       |           | x
+Improve RCU scalability      |           | x
+**Networking**               |           | x
+**Testing**                  |           |
+Add test cases               |           | x
+Continous integration        |           | x
+Improve/extend testing fw    | x         |
+**Graphics**                 |           | x
+**Audio**                    |           | x
+**NUMA**                     |           |
+Support for other NUMA archs | x         |
+Improve NUMA support         | x         |
+Port existing frameworks     | x         |
+**Applications**             |           |
+QEMU                         |           |
+Bazaar                       |           |
+DOSBox                       |           |
+Improve userspace debugging  | x         |
+**Misc.**                    |           |
+GCC stuff                    |           | x
+PAE on IA-32                 | x         |
+Service manager              | x
+
+
 ## "Possible further work" after reading theses
 
 For this, I haven't read the whole theses; that would take too much time in this stage (remember wide over deep). Instead, I only read the last part which usually talks specifically about possible further work. Some ideas are mine and some are proposed by the theses' authors.
