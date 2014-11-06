@@ -34,6 +34,7 @@ Improve userspace debugging  | x         |
 GCC stuff                    |           | x
 PAE on IA-32                 | x         |
 Service manager              | x
+Graceful system shutdown     | x
 
 
 ## "Possible further work" after reading theses
@@ -66,3 +67,4 @@ The following is a list of interesting tickets in [HelenOS' trac](http://trac.he
 * [Ticket #574: Add \*-helenos-\* target to GCC](http://trac.helenos.org/ticket/574): Looks a bit boring.
 * [Ticket #11: Support PAE on ia32](http://trac.helenos.org/ticket/11): This ticket is quite old. Is it still valid? Looks interesting, and having seen how neatly organized everything is in HelenOS, it isn't that scary.
 * [Ticket #525: Service manager](http://trac.helenos.org/ticket/525): Interesting, but seems too much on the userspace side.
+* [Ticket #414: Graceful system shutdown](http://trac.helenos.org/ticket/414): Interesting.
