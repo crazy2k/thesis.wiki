@@ -34,6 +34,13 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
  * ~~Port HelenOS to Raspberry Pi or BeagleBoard-xM~~
  * Service manager
  * Graceful system shutdown
+ * ~~Green HelenOS~~
+ * Real-time HelenOS
+ * ~~Port ZFS to HelenOS~~
+ * ~~HelenOS as a development platform~~
+ * DTrace-like instrumentation and observability
+ * ~~Multi-instance VFS, file system namespaces~~
+ * ~~User space scheduling, user space paging, user space driven SMP initialization~~
 
 ## "Possible further work" after reading theses
 
@@ -70,3 +77,14 @@ The following is a list of interesting tickets in [HelenOS' trac](http://trac.he
 ## Contemplated platforms
 
 * [Raspberry Pi](http://trac.helenos.org/wiki/ContemplatedPlatforms#RaspberryPi): This was the only platform that caught my attention, mainly because it's easy to get one of those, but I don't know if there's anything interesting in porting HelenOS to these. (Same may apply to [BeagleBoard-xM](http://trac.helenos.org/wiki/ContemplatedPlatforms#BeagleBoard-xM).)
+
+## Contemplated features
+
+* [Green HelenOS](http://trac.helenos.org/wiki/ContemplatedFeatures#GreenHelenOS): It would be nice to have that in HelenOS, but I don't find it so interesting.
+* [Real-time HelenOS](http://trac.helenos.org/wiki/ContemplatedFeatures#Real-timeHelenOS): A bit scary, but interesting.
+* [Port ZFS to HelenOS](http://trac.helenos.org/wiki/ContemplatedFeatures#PortZFStoHelenOS): Doesn't sound interesting.
+* [HelenOS as a development platform](http://trac.helenos.org/wiki/ContemplatedFeatures#HelenOSasadevelopmentplatform): Too much on the userspace side to me.
+* [Other particular topics](http://trac.helenos.org/wiki/ContemplatedFeatures#Otherparticulartopics)
+ * DTrace-like instrumentation and observability: Definitely interesting.
+ * Multi-instance VFS, file system namespaces: Sounds good, but someone else is working on VFS and that makes it less attractive.
+ * User space scheduling, user space paging, user space driven SMP initialization: How much of this is already done? Sounds good, but not so interesting.
