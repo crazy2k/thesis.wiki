@@ -31,6 +31,7 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
 * **Misc.**
  * ~~GCC stuff~~
  * ~~PAE on IA-32~~
+ * ~~Port HelenOS to Raspberry Pi or BeagleBoard-xM~~
  * Service manager
  * Graceful system shutdown
 
@@ -65,3 +66,7 @@ The following is a list of interesting tickets in [HelenOS' trac](http://trac.he
 * [Ticket #11: Support PAE on ia32](http://trac.helenos.org/ticket/11): This ticket is quite old. Is it still valid? Looks interesting, and having seen how neatly organized everything is in HelenOS, it isn't that scary.
 * [Ticket #525: Service manager](http://trac.helenos.org/ticket/525): Interesting, but seems too much on the userspace side.
 * [Ticket #414: Graceful system shutdown](http://trac.helenos.org/ticket/414): Interesting.
+
+## Contemplated platforms
+
+* [Raspberry Pi](http://trac.helenos.org/wiki/ContemplatedPlatforms#RaspberryPi): This was the only platform that caught my attention, mainly because it's easy to get one of those, but I don't know if there's anything interesting in porting HelenOS to these. (Same may apply to [BeagleBoard-xM](http://trac.helenos.org/wiki/ContemplatedPlatforms#BeagleBoard-xM).)
