@@ -2,40 +2,37 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
 
 ## Summary
 
-Topic                        | Promising | Not promising
-:----------------------------|:---------:|:------------:
-**Process Management**       |           |
-Improve interproc. isolation | x         |
-**Filesystem**               |           |
-Improve VFS                  | x         |
-**Disk**                     |           |
-Implement LVM                | x         |
-**FUSE**                     |           | x
-**Memory**                   |           |
-Implement RCU-variants       |           | x
-Improve RCU scalability      |           | x
-**Networking**               |           | x
-**Testing**                  |           |
-Add test cases               |           | x
-Continous integration        |           | x
-Improve/extend testing fw    | x         |
-**Graphics**                 |           | x
-**Audio**                    |           | x
-**NUMA**                     |           |
-Support for other NUMA archs | x         |
-Improve NUMA support         | x         |
-Port existing frameworks     | x         |
-**Applications**             |           |
-QEMU                         |           |
-Bazaar                       |           |
-DOSBox                       |           |
-Improve userspace debugging  | x         |
-**Misc.**                    |           |
-GCC stuff                    |           | x
-PAE on IA-32                 | x         |
-Service manager              | x
-Graceful system shutdown     | x
-
+* **Process Management**
+ * Improve interproc. isolation
+* **Filesystem**
+ * Improve VFS
+* **Disk**
+ * Implement LVM
+* ~~**FUSE**~~
+* **Memory**
+ * ~~Implement RCU-variants~~
+ * ~~Improve RCU scalability~~
+* ~~**Networking**~~
+* **Testing**
+ * ~~Add test cases~~
+ * ~~Continous integration~~
+ * Improve/extend testing framework
+* ~~**Graphics**~~
+* ~~**Audio**~~
+* **NUMA**
+ * Support for other NUMA archs
+ * Improve NUMA support
+ * Port existing frameworks
+* **Applications**
+ * ~~QEMU~~
+ * ~~Bazaar~~
+ * ~~DOSBox~~
+ * Improve userspace debugging
+* **Misc.**
+ * ~~GCC stuff~~
+ * PAE on IA-32
+ * Service manager
+ * Graceful system shutdown
 
 ## "Possible further work" after reading theses
 
