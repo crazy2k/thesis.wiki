@@ -5,10 +5,10 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
 * **Process Management**
  * Improve interproc. isolation
 * **Filesystem**
- * Improve VFS
+ * ~~Improve VFS~~
 * **Disk**
- * Implement LVM
-* ~~**FUSE**~~
+ * ~~Implement LVM~~
+* **FUSE**
 * **Memory**
  * ~~Implement RCU-variants~~
  * ~~Improve RCU scalability~~
@@ -19,10 +19,10 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
  * Improve/extend testing framework
 * ~~**Graphics**~~
 * ~~**Audio**~~
-* **NUMA**
- * Support for other NUMA archs
- * Improve NUMA support
- * Port existing frameworks
+* ~~**NUMA**~~
+ * ~~Support for other NUMA archs~~
+ * ~~Improve NUMA support~~
+ * ~~Port existing frameworks~~
 * **Applications**
  * ~~QEMU~~
  * ~~Bazaar~~
@@ -30,7 +30,7 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
  * Improve userspace debugging
 * **Misc.**
  * ~~GCC stuff~~
- * PAE on IA-32
+ * ~~PAE on IA-32~~
  * Service manager
  * Graceful system shutdown
 
