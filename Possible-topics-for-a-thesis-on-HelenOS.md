@@ -16,7 +16,7 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
 * **Testing**
  * ~~Add test cases~~
  * ~~Continous integration~~
- * Improve/extend testing framework
+ * ~~Improve/extend testing framework~~
 * ~~**Graphics**~~
 * ~~**Audio**~~
 * ~~**NUMA**~~
