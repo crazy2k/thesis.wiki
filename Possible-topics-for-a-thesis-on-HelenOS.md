@@ -3,7 +3,7 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
 ## Summary
 
 * **Process Management**
- * Improve interproc. isolation
+ * ~~Improve interproc. isolation~~
 * **Filesystem**
  * ~~Improve VFS~~
 * **Disk**
