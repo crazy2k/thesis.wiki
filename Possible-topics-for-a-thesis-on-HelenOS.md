@@ -2,6 +2,17 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
 
 ## Summary
 
+The list of possible topics has shrinked to:
+
+* Improve userspace debugging; DTrace-like instrumentation and observability
+* FUSE
+* Service manager
+* Graceful system shutdown
+* Real-time HelenOS
+* Port HelenOS to Raspberry Pi or BeagleBoard-xM
+
+Here's the old list of possible topics:
+
 * **Process Management**
  * ~~Improve interproc. isolation~~
 * **Filesystem**
@@ -31,7 +42,7 @@ The idea with this page is to explore all possible thesis topics. Initially, I'l
 * **Misc.**
  * ~~GCC stuff~~
  * ~~PAE on IA-32~~
- * ~~Port HelenOS to Raspberry Pi or BeagleBoard-xM~~
+ * Port HelenOS to Raspberry Pi or BeagleBoard-xM
  * Service manager
  * Graceful system shutdown
  * ~~Green HelenOS~~
