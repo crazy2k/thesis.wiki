@@ -9,7 +9,8 @@ The list of possible topics has shrinked to:
 * Service manager
 * Graceful system shutdown
 * Real-time HelenOS
-* Port HelenOS to Raspberry Pi or BeagleBoard-xM
+* ~~Port HelenOS to Raspberry Pi or BeagleBoard-xM~~
+ * I won't be in Buenos Aires for some time, and I don't want my thesis to stall because of a broken hardware I can't replace easily.
 
 Here's the old list of possible topics:
 
