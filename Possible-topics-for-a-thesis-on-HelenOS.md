@@ -19,6 +19,8 @@ FUSE is described as a userspace filesystem framework. The original implementati
 
 ## Real-time HelenOS
 
+    - Sounds scary
+
 ## ~~Port HelenOS to Raspberry Pi or BeagleBoard-xM~~
 
 This one was easy. I won't be in Buenos Aires for some time, and I don't want my thesis to stall because of a broken piece of hardware I can't replace easily.
