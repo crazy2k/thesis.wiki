@@ -18,6 +18,8 @@ The list of possible topics has shrinked to the following.
 
 This one was easy. I won't be in Buenos Aires for some time, and I don't want my thesis to stall because of a broken piece of hardware I can't replace easily.
 
+***
+
 Here's the old list of possible topics:
 
 * **Process Management**
