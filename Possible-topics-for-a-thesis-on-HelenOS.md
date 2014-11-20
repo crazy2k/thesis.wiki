@@ -8,6 +8,11 @@ The list of possible topics has shrinked to the following.
 
 ## FUSE
 
+FUSE is described as a userspace filesystem framework. The original implementation consists of a kernel modulo, a userspace library and a mount utility.
+
+    + Not the first thesis on FUSE (there's prev. experience in the topic so thesis can go faster)
+    - I don't find the topic extremely interesting
+
 ## Service manager
 
 ## Graceful system shutdown
