@@ -1,20 +1,20 @@
 The idea with this page is to explore all possible thesis topics. Initially, I'll go wide, instead of deep. I want to know which broad areas I am and which ones I am not interested in enough to make a thesis about.
 
-## Summary
+# Summary
 
 The list of possible topics has shrinked to the following.
 
-### Improve userspace debugging; DTrace-like instrumentation and observability
+## Improve userspace debugging; DTrace-like instrumentation and observability
 
-### FUSE
+## FUSE
 
-### Service manager
+## Service manager
 
-### Graceful system shutdown
+## Graceful system shutdown
 
-### Real-time HelenOS
+## Real-time HelenOS
 
-### ~~Port HelenOS to Raspberry Pi or BeagleBoard-xM~~
+## ~~Port HelenOS to Raspberry Pi or BeagleBoard-xM~~
 
 This one was easy. I won't be in Buenos Aires for some time, and I don't want my thesis to stall because of a broken piece of hardware I can't replace easily.
 
@@ -60,16 +60,16 @@ Here's the old list of possible topics:
  * ~~Multi-instance VFS, file system namespaces~~
  * ~~User space scheduling, user space paging, user space driven SMP initialization~~
 
-## "Possible further work" after reading theses
+# "Possible further work" after reading theses
 
 For this, I haven't read the whole theses; that would take too much time in this stage (remember wide over deep). Instead, I only read the last part which usually talks specifically about possible further work. Some ideas are mine and some are proposed by the theses' authors.
 
-### Bachelor theses
+## Bachelor theses
 
 * [HelenOS Installer](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fdt-thesis.pdf), 2014: Implement LVM.
 * [Improved VFS design for HelenOS](https://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fjzr-thesis.pdf), 2013: Author talks about HelenOS having flaws related to inter-process isolation. And says that after those are fixed, the implemented services could be used secure user accounts and secure environments for applications. So, two possible things to work on: HelenOS' flaws in inter-process isolation, and improvements on the VFS.
 
-### Master theses
+## Master theses
 
 * [HelenOS VFS-FUSE connector](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fzb-thesis.pdf), 2014: It's not clear whether there's anything else FUSE-related to work on.
 * [Read-Copy-Update for HelenOS](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fah-thesis.pdf), 2013: Implement RCU-variants for specific cases. Implement hierarchical locking to make RCU's write-side more scalable.
@@ -79,7 +79,7 @@ For this, I haven't read the whole theses; that would take too much time in this
 * [Graphics stack for HelenOS](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fpk-thesis.pdf), 2013: Improvement to the graphics driver (direct rendering, acceleration), graphics library and  widget toolkit. Desktop environment. Platform specific improvements. Porting of existing libraries and toolkits.  
 * [Support for NUMA hardware in HelenOS](http://docs.google.com/viewer?url=http%3A%2F%2Fwww.helenos.org%2Fdoc%2Ftheses%2Fvh-thesis.pdf), 2011: Add support for NUMA architectures other than Intel/AMD. Work on different features that would make NUMA support better. Port existing parallel programming frameworks. 
 
-## Interesting tickets
+# Interesting tickets
 
 The following is a list of interesting tickets in [HelenOS' trac](http://trac.helenos.org/). Probably none of them is big or interesting enough for a thesis, but they can give me ideas for a proper topic.
 
@@ -92,11 +92,11 @@ The following is a list of interesting tickets in [HelenOS' trac](http://trac.he
 * [Ticket #525: Service manager](http://trac.helenos.org/ticket/525): Interesting, but seems too much on the userspace side.
 * [Ticket #414: Graceful system shutdown](http://trac.helenos.org/ticket/414): Interesting.
 
-## Contemplated platforms
+# Contemplated platforms
 
 * [Raspberry Pi](http://trac.helenos.org/wiki/ContemplatedPlatforms#RaspberryPi): This was the only platform that caught my attention, mainly because it's easy to get one of those, but I don't know if there's anything interesting in porting HelenOS to these. (Same may apply to [BeagleBoard-xM](http://trac.helenos.org/wiki/ContemplatedPlatforms#BeagleBoard-xM).)
 
-## Contemplated features
+# Contemplated features
 
 * [Green HelenOS](http://trac.helenos.org/wiki/ContemplatedFeatures#GreenHelenOS): It would be nice to have that in HelenOS, but I don't find it so interesting.
 * [Real-time HelenOS](http://trac.helenos.org/wiki/ContemplatedFeatures#Real-timeHelenOS): A bit scary, but interesting.
