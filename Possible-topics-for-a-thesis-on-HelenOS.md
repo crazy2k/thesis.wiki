@@ -6,20 +6,22 @@ The list of possible topics has shrinked to the following.
 
 ## Improve userspace debugging; DTrace-like instrumentation and observability
 
-## FUSE
-
+## ~~FUSE~~
 FUSE is described as a userspace filesystem framework. The original implementation consists of a kernel modulo, a userspace library and a mount utility.
 
     + Not the first thesis on FUSE (there's prev. experience in the topic so thesis can go faster)
     - I don't find the topic extremely interesting
 
-## Service manager
+## Service manager and Graceful system shutdown
 
-## Graceful system shutdown
+A service manager is needed to make services start/stop in a neat and efficient way. Also, shutdown should be done better than how it's done today (pretty much just killing everything without notification nor proper cleanups). I think these topics can be merged into one.
+
+    + I find it interesting
 
 ## Real-time HelenOS
 
-    - Sounds scary
+    - Sounds hard (lots of hair-pulling moments)
+    - Probably involves touching lots of parts of the system
 
 ## ~~Port HelenOS to Raspberry Pi or BeagleBoard-xM~~
 
