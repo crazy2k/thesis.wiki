@@ -20,6 +20,8 @@ A service manager is needed to make services start/stop in a neat and efficient 
 
 ## Real-time HelenOS
 
+    + Interesting
+    + I'd probably learn important stuff
     - Sounds hard (lots of hair-pulling moments)
     - Probably involves touching lots of parts of the system
 
