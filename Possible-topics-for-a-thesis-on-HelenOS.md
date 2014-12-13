@@ -6,6 +6,8 @@ The list of possible topics has shrinked to the following.
 
 ## Improve userspace debugging; DTrace-like instrumentation and observability
 
+    - Not as interesting as the other two still alive
+
 ## ~~FUSE~~
 FUSE is described as a userspace filesystem framework. The original implementation consists of a kernel modulo, a userspace library and a mount utility.
 
@@ -21,7 +23,7 @@ A service manager is needed to make services start/stop in a neat and efficient 
 ## Real-time HelenOS
 
     + Interesting
-    + I'd probably learn important stuff
+    + I'd probably learn relevant stuff
     - Sounds hard (lots of hair-pulling moments)
     - Probably involves touching lots of parts of the system
 
