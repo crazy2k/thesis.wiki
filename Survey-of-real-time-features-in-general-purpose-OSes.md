@@ -15,9 +15,12 @@ Scheduling classes are iterated in decreasing priority order. Priority order tod
 4. CFS scheduling class 
 5. Idle scheduling class 
 
-The Stop scheduling class is a special scheduling class that allows for a function to run on a single CPU in the context of a task with the highest possible priority, that is, it can't be preempted and it preempts any other task. [[VIDSMT]](#references)
+The Stop scheduling class is a special scheduling class that allows for a function to run on a single CPU in the context of a task with the highest possible priority, that is, it can't be preempted and it preempts any other task. [\[VIDSMT\]](#references)
 
 The Deadline scheduling class implements an Earliest Deadline First algorithm, a very common scheduling algorithm in real-time systems. The Real-time scheduling class implements the SCHED_RR and SCHED_FIFO scheduling policies, as described in POSIX real-time extension. 
 
 # References
-| [VIDSMT] | [Removing Stop Machine From The Tracing Infrastructure](http://video.linux.com/videos/removing-stop-machine-from-the-tracing-infrastructure)
+
+| Ref. | Title |
+| ---- | ----- |
+| [VIDSMT] | [Removing Stop Machine From The Tracing Infrastructure](http://video.linux.com/videos/removing-stop-machine-from-the-tracing-infrastructure) |
