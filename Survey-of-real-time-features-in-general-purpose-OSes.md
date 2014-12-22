@@ -32,8 +32,10 @@ As for the scheduling of threads, Solaris implements a global priority model wit
 1. **Interrupt class** (prio. 160-169): Used only by interrupt threads, making them have priority over all other threads in the system.
 2. **Real-time class** (prio. 100-159): Fixed-priority, fixed-quantum scheduling.
 3. **System class** (prio. 60-99): Used for system threads. Threads run until they block or complete (no quantum).
-4. **Fixed-priority class** (prio. 0-60): Priority remains fixed throughout the life of the thread.
-5. **Fair-share class** (prio. 0-60)
+4. **Fixed-priority class** (prio. 0-59): Priority remains fixed throughout the life of the thread.
+5. **Fair-share class** (prio. 0-59): Threads in this class are not scheduled according to priority, but based on share allocation and CPU utilization.
+6. **Interactive class** (prio. 0-59): This class, used by the desktop windowing system, allows boosting the priority of threads relevant to the window under focus.
+7. **Timeshare class** (prio. 0-59): Default class. Changes priorities dynamically according to recent processor usage.
 
 # References
 
