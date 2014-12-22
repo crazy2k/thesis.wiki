@@ -19,7 +19,7 @@ Scheduling classes are iterated in decreasing priority order. Priority order tod
 
 The Stop scheduling class is a special scheduling class that allows for a function to run on a single CPU in the context of a task with the highest possible priority, that is, it can't be preempted and it preempts any other task. Apparently, this class is used, for example, for the "stop machine" mechanism, which allows for a function to run on one processor while all other processors are stopped; pretty much turning a multiprocessor machine into a uniprocessor machine. There are a number of applications for this including CPU hotplugging, modules unloading and, at least in the past, tracing [\[VIDSMT\]](#references).
 
-The Deadline scheduling class implements an Earliest Deadline First + Constant Bandwidth Server algorithm. EDF is a very common scheduling algorithm in real-time systems which, as its name says, executes the task whose deadline's expiration is nearer [\[EDF\]](#references). The combination with the CBS algorithm allows to isolate the behaviour of tasks between each other.
+The Deadline scheduling class implements an Earliest Deadline First + Constant Bandwidth Server algorithm. EDF is a very common scheduling algorithm in real-time systems which, as its name says, executes the task whose deadline's expiration is nearer [\[EDF\]](#references). The combination with the CBS algorithm allows to isolate the behaviour of tasks between each other [\[LDOCDL\]](#references).
 
 The Real-time scheduling class implements the SCHED_RR and SCHED_FIFO scheduling policies, as described in POSIX real-time extension. 
 
@@ -45,4 +45,5 @@ For real-time applications, the real-time class is obviously a good fit, since t
 | ---- | ----- |
 | [VIDSMT] | [Removing Stop Machine From The Tracing Infrastructure](http://video.linux.com/videos/removing-stop-machine-from-the-tracing-infrastructure) |
 | [EDF]    | ["Earliest deadline first" article on Wikipedia](http://en.wikipedia.org/wiki/Earliest_deadline_first_scheduling) |
+| [LDOCDL] | [Linux tree: /Documentation/scheduler/sched-deadline.txt](https://github.com/torvalds/linux/blob/master/Documentation/scheduler/sched-deadline.txt) |
 | [SOLINT] | Richard McDougall, Jim Mauro. Solaris Internals, Second Edition. Prentice Hall. |
