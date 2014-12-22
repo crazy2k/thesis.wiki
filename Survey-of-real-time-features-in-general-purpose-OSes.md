@@ -25,7 +25,15 @@ The Real-time scheduling class implements the SCHED_RR and SCHED_FIFO scheduling
 
 # Solaris
 
-Solaris threads model used to separate the notions of kernel threads (unit of scheduling), lightweight processes (LWPs; the execution context for a user thread) and user threads (a thread and its state within a user process). Beginning with version 9, Solaris introduced a simpler threads model in which there is a one-to-one relationship between the three; in other words, now every user thread is associated with only one LWP, and every LWP is assigned a unique kernel thread.
+Solaris threads model used to separate the notions of kernel threads (unit of scheduling), lightweight processes (LWPs; the execution context for a user thread) and user threads (a thread and its state within a user process). Beginning with version 8, Solaris introduced a simpler threads model in which there is a one-to-one relationship between the three; in other words, every user thread is associated with only one LWP, and every LWP is assigned a unique kernel thread.
+
+As for the scheduling of threads, Solaris implements a global priority model with 170 possible priority values. This space is partitioned by different scheduling classes:
+
+1. **Interrupt class** (prio. 160-169): Used only by interrupt threads, making them have priority over all other threads in the system.
+2. **Real-time class** (prio. 100-159): Fixed-priority, fixed-quantum scheduling.
+3. **System class** (prio. 60-99): Used for system threads. Threads run until they block or complete (no quantum).
+4. **Fixed-priority class** (prio. 0-60): Priority remains fixed throughout the life of the thread.
+5. **Fair-share class** (prio. 0-60)
 
 # References
 
