@@ -23,6 +23,10 @@ The Deadline scheduling class implements an Earliest Deadline First + Constant B
 
 The Real-time scheduling class implements the SCHED_RR and SCHED_FIFO scheduling policies, as described in POSIX real-time extension. 
 
+# Solaris
+
+Solaris threads model used to separate the notions of kernel threads (unit of scheduling), lightweight processes (LWPs; the execution context for a user thread) and user threads (a thread and its state within a user process). Beginning with version 9, Solaris introduced a simpler threads model in which there is a one-to-one relationship between the three; in other words, now every user thread is associated with only one LWP, and every LWP is assigned a unique kernel thread.
+
 # References
 
 | Ref. | Title |
