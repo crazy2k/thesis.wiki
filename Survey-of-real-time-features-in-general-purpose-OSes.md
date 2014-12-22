@@ -27,15 +27,17 @@ The Real-time scheduling class implements the SCHED_RR and SCHED_FIFO scheduling
 
 Solaris threads model used to separate the notions of kernel threads (unit of scheduling), lightweight processes (LWPs; the execution context for a user thread) and user threads (a thread and its state within a user process). Beginning with version 8, Solaris introduced a simpler threads model in which there is a one-to-one relationship between the three; in other words, every user thread is associated with only one LWP, and every LWP is assigned a unique kernel thread.
 
-As for the scheduling of threads, Solaris implements a global priority model with 170 possible priority values. This space is partitioned by different scheduling classes:
+As for the scheduling of threads, Solaris implements a global priority model with 170 possible priority values. Lower-priority threads are preempted by higher-priority runnable threads; preemption is possible even in kernel-space. The priority space is partitioned by different scheduling classes:
 
 1. **Interrupt class** (prio. 160-169): Used only by interrupt threads, making them have priority over all other threads in the system.
 2. **Real-time class** (prio. 100-159): Fixed-priority, fixed-quantum scheduling.
 3. **System class** (prio. 60-99): Used for system threads. Threads run until they block or complete (no quantum).
 4. **Fixed-priority class** (prio. 0-59): Priority remains fixed throughout the life of the thread.
-5. **Fair-share class** (prio. 0-59): Threads in this class are not scheduled according to priority, but based on share allocation and CPU utilization.
+5. **Fair-share class** (prio. 0-59): Threads in this class are not scheduled according to priority, but based on share (CPU resources) allocation and CPU utilization.
 6. **Interactive class** (prio. 0-59): This class, used by the desktop windowing system, allows boosting the priority of threads relevant to the window under focus.
 7. **Timeshare class** (prio. 0-59): Default class. Changes priorities dynamically according to recent processor usage.
+
+For real-time applications, the real-time class is obviously a good fit, since threads there have the highest priority (except for threads in the interrupt class, but that class is exclusive for interrupt threads); they even preempt system threads. A thread in the fixed-priority class may also achieve reasonable results, given a certain system load.
 
 # References
 
