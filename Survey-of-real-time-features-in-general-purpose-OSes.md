@@ -12,6 +12,7 @@ Some of the most important extensions are:
  * Real-time signals are queued. With traditional signals, if a signal was pending and more instances of the same signal were sent to a process, only the first was delivered.
  * Real-time signals can now carry data which the signal handler in the process can retrieve.
  * Real-time signals have a well-defined order of delivery: Lowest-numbered signal is delivered first.
+* **Semaphores**: In addition to kernel-based semaphores, which involve system calls for every operation, there are now user-based semaphores that allow for highly concurrent processes to synchronize with much less overhead: Operations are done in userspace except when a process has to block; depending on the application, this can happen rarely.
 
 # Linux
 
