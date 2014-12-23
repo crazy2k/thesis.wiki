@@ -15,6 +15,7 @@ Some of the most important extensions are:
 * **Semaphores**: In addition to kernel-based semaphores, which involve system calls for every operation, there are now user-based semaphores that allow for highly concurrent processes to synchronize with much less overhead: Operations are done in userspace except when a process has to block; depending on the application, this can happen rarely.
 * **Special scheduling policies**: Perhaps the most important addition, since these policies bring to UNIX systems the reasonable predictability needed for many real-time applications.
  * `SCHED_FIFO`: Processes with this policy are placed in a list, which corresponds to the process' priority level, ordered by waiting time. The runnable process in the highest-priority list with the highest waiting time is executed at any time, and it's executed until it voluntarily blocks or is preempted by a higher-priority process that becomes runnable.
+ * `SCHED_RR`: This policy is very similar to `SCHED_FIFO`. There's a list of processes for each priority level, and the same rules regarding preemption apply, with one difference: Processes have a timeslice or quantum to run and, if they use it all, they're preempted and the next process in the list gets to run. In other words, every per-priority-level list works like the typical round-robin algorithm.
 
 # Linux
 
