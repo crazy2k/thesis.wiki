@@ -1,6 +1,6 @@
 # POSIX real-time extension
 
-Beginning with POSIX.1b, a series of extensions were added to the standard to address the needs of real-time applications, including asynchronous I/O, memory locking, real-time clocks, special scheduling policies, real-time signals and semaphores.
+Beginning with POSIX.1b, a series of extensions were added to the standard to address the needs of real-time applications, including asynchronous I/O, memory locking, real-time clocks, special scheduling policies, real-time signals and semaphores. Compliance with all real-time features described in POSIX (even a recent version of the standard), however, does not imply the operating system qualifies as *hard* real-time.
 
 # Linux
 
