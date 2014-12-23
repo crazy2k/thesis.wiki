@@ -30,8 +30,8 @@ Scheduling classes are iterated in decreasing priority order. Priority order tod
 
 1. **Stop scheduling class** (`kernel/sched/stop_task.c`)
 2. **Deadline scheduling class** (`kernel/sched/deadline.c`)
-3. **Real-time scheduling class**
-4. **CFS scheduling class**
+3. **Real-time scheduling class** (`kernel/sched/rt.c`)
+4. **CFS scheduling class** (`kernel/sched/fair.c`)
 5. **Idle scheduling class**
 
 The Stop scheduling class is a special scheduling class that allows for a function to run on a single CPU in the context of a task with the highest possible priority, that is, it can't be preempted and it preempts any other task. Apparently, this class is used, for example, for the "stop machine" mechanism, which allows for a function to run on one processor while all other processors are stopped; pretty much turning a multiprocessor machine into a uniprocessor machine. There are a number of applications for this including CPU hotplugging, modules unloading and, at least in the past, tracing [\[VIDSMT\]](#references).
