@@ -4,7 +4,7 @@ Beginning with POSIX.1b, a series of extensions were added to the standard to ad
 
 Some of the most important extensions are:
 
-* Asynchronous I/O: This allows for an application not to stall waiting on some I/O request. For example, function lio_listio() allows an application to request many I/O operations and continue processing. When all 
+* Asynchronous I/O: This allows for an application not to stall waiting on some I/O request. For example, function lio_listio() makes it possible for an application to request many I/O operations and continue processing. When all requests are satisfied, the application is notified via a signal.
 
 # Linux
 
