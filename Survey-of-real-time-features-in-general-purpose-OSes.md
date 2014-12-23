@@ -1,6 +1,6 @@
 # POSIX real-time extension
 
-Beginning with POSIX.1b, a series of extensions were added to the standard to address the needs of real-time applications. Compliance with all real-time features described in POSIX (even a recent version of the standard[\[I10031\]](#references)), however, does not imply the operating system qualifies as *hard* real-time, since the API provides no way for an application to be guaranteed strict response times.
+Beginning with POSIX.1b, a series of extensions were added to the standard to address the needs of real-time applications. Compliance with all real-time features described in POSIX (even a recent version of the standard [\[I10031\]](#references)), however, does not imply the operating system qualifies as *hard* real-time, since the API provides no way for an application to be guaranteed strict response times.
 
 Some of the most important extensions are:
 
