@@ -38,7 +38,7 @@ The Stop scheduling class is a special scheduling class that allows for a functi
 
 The Deadline scheduling class implements an Earliest Deadline First + Constant Bandwidth Server algorithm. EDF is a very common scheduling algorithm in real-time systems which, as its name says, executes the task whose deadline's expiration is nearer [\[EDF\]](#references). The combination with the CBS algorithm allows to isolate the behaviour of tasks between each other [\[LDOCDL\]](#references).
 
-The Real-time scheduling class implements the `SCHED_FIFO` and `SCHED_RR` scheduling policies, as described in POSIX real-time extension. SUSv3 requires 32 priority levels for these policies, but Linux provides 99 (from 1 to 99) priority levels.
+The Real-time scheduling class implements the `SCHED_FIFO` and `SCHED_RR` scheduling policies, as described in POSIX real-time extension. SUSv3 requires 32 priority levels for these policies, but Linux provides 99 (from 1 to 99) priority levels [\[TLPI\]](#references).
 
 The Completely Fair Scheduling class implements `SCHED_NORMAL` (aliased as `SCHED_OTHER` in userspace, for POSIX compliance), `SCHED_BATCH` and `SCHED_IDLE` policies. `SCHED_NORMAL` processes are scheduled by the default scheduler, the Completely Fair Scheduler, which replaced the so-called O(1) Scheduler in version 2.6.23. The `SCHED_BATCH` policy is similar to the default policy but is intended for batch-style processes, and `SCHED_IDLE` is similar too but is intended for low-priority jobs. Neither of these policies was thought for real-time processes.
 
@@ -69,3 +69,4 @@ For real-time applications, the real-time class is obviously a good fit, since t
 | [LDOCDL] | [Linux tree: /Documentation/scheduler/sched-deadline.txt](https://github.com/torvalds/linux/blob/master/Documentation/scheduler/sched-deadline.txt) |
 | [SOLINT] | Richard McDougall, Jim Mauro. Solaris Internals, Second Edition. Prentice Hall. |
 | [I10031] | [IEEE Std 1003.1, 2013 Edition](http://pubs.opengroup.org/onlinepubs/9699919799/) |
+| [TLPI] | Michael Kerrisk. The Linux Programming Interface. No Starch Press |
