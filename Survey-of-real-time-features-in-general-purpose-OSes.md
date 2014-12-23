@@ -38,7 +38,7 @@ The Stop scheduling class is a special scheduling class that allows for a functi
 
 The Deadline scheduling class implements an Earliest Deadline First + Constant Bandwidth Server algorithm. EDF is a very common scheduling algorithm in real-time systems which, as its name says, executes the task whose deadline's expiration is nearer [\[EDF\]](#references). The combination with the CBS algorithm allows to isolate the behaviour of tasks between each other [\[LDOCDL\]](#references).
 
-The Real-time scheduling class implements the SCHED_RR and SCHED_FIFO scheduling policies, as described in POSIX real-time extension. 
+The Real-time scheduling class implements the `SCHED_FIFO` and `SCHED_RR` scheduling policies, as described in POSIX real-time extension. SUSv3 requires 32 priority levels for these policies, but Linux provides 99 (from 1 to 99) priority levels.
 
 # Solaris
 
