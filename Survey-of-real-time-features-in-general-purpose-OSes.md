@@ -1,5 +1,7 @@
 # POSIX real-time extension
 
+Beginning with POSIX.1b, a series of extensions were added to the standard to address the needs of real-time applications, including asynchronous I/O, memory locking, real-time clocks, special scheduling policies, real-time signals and semaphores.
+
 # Linux
 
 The Linux scheduling algorithm can be summarized in the following pseudocode:
