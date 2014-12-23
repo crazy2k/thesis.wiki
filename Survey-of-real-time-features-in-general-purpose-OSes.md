@@ -32,7 +32,7 @@ Scheduling classes are iterated in decreasing priority order. Priority order tod
 2. **Deadline scheduling class** (`kernel/sched/deadline.c`)
 3. **Real-time scheduling class** (`kernel/sched/rt.c`)
 4. **Completely Fair Scheduling class** (`kernel/sched/fair.c`)
-5. **Idle scheduling class**
+5. **Idle scheduling class** (`kernel/sched/idle_task.c`)
 
 The Stop scheduling class is a special scheduling class that allows for a function to run on a single CPU in the context of a task with the highest possible priority, that is, it can't be preempted and it preempts any other task. Apparently, this class is used, for example, for the "stop machine" mechanism, which allows for a function to run on one processor while all other processors are stopped; pretty much turning a multiprocessor machine into a uniprocessor machine. There are a number of applications for this including CPU hotplugging, modules unloading and, at least in the past, tracing [\[VIDSMT\]](#references).
 
@@ -41,6 +41,8 @@ The Deadline scheduling class implements an Earliest Deadline First + Constant B
 The Real-time scheduling class implements the `SCHED_FIFO` and `SCHED_RR` scheduling policies, as described in POSIX real-time extension. SUSv3 requires 32 priority levels for these policies, but Linux provides 99 (from 1 to 99) priority levels.
 
 The Completely Fair Scheduling class implements `SCHED_NORMAL` (aliased as `SCHED_OTHER` in userspace, for POSIX compliance), `SCHED_BATCH` and `SCHED_IDLE` policies. `SCHED_NORMAL` processes are scheduled by the default scheduler, the Completely Fair Scheduler, which replaced the so-called O(1) Scheduler in version 2.6.23. The `SCHED_BATCH` policy is similar to the default policy but is intended for batch-style processes, and `SCHED_IDLE` is similar too but is intended for low-priority jobs. Neither of these policies was thought for real-time processes.
+
+Finally, the Idle scheduling class is a simple, special class for the per-CPU idle tasks which execute when there aren't any runnable processes.
 
 # Solaris
 
