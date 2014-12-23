@@ -4,7 +4,8 @@ Beginning with POSIX.1b, a series of extensions were added to the standard to ad
 
 Some of the most important extensions are:
 
-* Asynchronous I/O: This allows for an application not to stall waiting on some I/O request. For example, function lio_listio() makes it possible for an application to request many I/O operations and continue processing. When all requests are satisfied, the application is notified via a signal.
+* **Asynchronous I/O**: This allows for an application not to stall waiting on some I/O request. For example, function `lio_listio()` makes it possible for an application to request many I/O operations and continue processing. When all requests are satisfied, the application is notified via a signal.
+* **Memory locking**: Functions like `mlock()` and `mlockall()` allow a process to disable paging for specific memory regions and for all memory the process has access to, respectively. This, among other applications, helps make response time of some time-critical processes more predictable.
 
 # Linux
 
