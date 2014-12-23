@@ -13,6 +13,8 @@ Some of the most important extensions are:
  * Real-time signals can now carry data which the signal handler in the process can retrieve.
  * Real-time signals have a well-defined order of delivery: Lowest-numbered signal is delivered first.
 * **Semaphores**: In addition to kernel-based semaphores, which involve system calls for every operation, there are now user-based semaphores that allow for highly concurrent processes to synchronize with much less overhead: Operations are done in userspace except when a process has to block; depending on the application, this can happen rarely.
+* **Special scheduling policies**: Perhaps the most important addition, since these policies bring to UNIX systems the reasonable predictability needed for many real-time applications.
+ * `SCHED_FIFO`:
 
 # Linux
 
