@@ -1,6 +1,6 @@
 # POSIX real-time extension
 
-Beginning with POSIX.1b, a series of extensions were added to the standard to address the needs of real-time applications, including asynchronous I/O, memory locking, real-time clocks, special scheduling policies, real-time signals and semaphores. Compliance with all real-time features described in POSIX (even a recent version of the standard), however, does not imply the operating system qualifies as *hard* real-time, since the API provides no way for an application to be guaranteed strict response times.
+Beginning with POSIX.1b, a series of extensions were added to the standard to address the needs of real-time applications. Compliance with all real-time features described in POSIX (even a recent version of the standard[\[I10031\]](#references)), however, does not imply the operating system qualifies as *hard* real-time, since the API provides no way for an application to be guaranteed strict response times.
 
 Some of the most important extensions are:
 
@@ -68,3 +68,4 @@ For real-time applications, the real-time class is obviously a good fit, since t
 | [EDF]    | ["Earliest deadline first" article on Wikipedia](http://en.wikipedia.org/wiki/Earliest_deadline_first_scheduling) |
 | [LDOCDL] | [Linux tree: /Documentation/scheduler/sched-deadline.txt](https://github.com/torvalds/linux/blob/master/Documentation/scheduler/sched-deadline.txt) |
 | [SOLINT] | Richard McDougall, Jim Mauro. Solaris Internals, Second Edition. Prentice Hall. |
+| [I10031] | [IEEE Std 1003.1, 2013 Edition](http://pubs.opengroup.org/onlinepubs/9699919799/) |
