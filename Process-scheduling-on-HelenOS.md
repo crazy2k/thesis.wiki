@@ -1,1 +1,1 @@
-Right after all kernel subsystems are initialized (by calling to each subsystem's `<subsystem>_init()` function), a task named `kernel` is created.
+Right after all kernel subsystems are initialized (by calling to each subsystem's `<subsystem>_init()` function) in `main_bsp_separated_stack()` (see more on [[HelenOS booting process (x86)]]), a task named `kernel`, whose associated address space is the kernel space, is created. 
