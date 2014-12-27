@@ -1,0 +1,1 @@
+Right after all kernel subsystems are initialized (by calling to each subsystem's `<subsystem>_init()` function), a task named `kernel` is created.
