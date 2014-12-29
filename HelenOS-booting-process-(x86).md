@@ -22,6 +22,8 @@ When the switch is done, code in function `main_bsp_separated_stack()` starts ex
 
 Right after that, a task named "kernel", whose associated address space is the kernel space, is created and then a thread belonging to that task is created too. This thread's name is "kinit" and will be in charge of running the `kinit()` function. Once the "kinit" thread is created, its state is switched to `Ready` (via de `thread_ready()` function) and the `scheduler()` function is called. This will make the "kinit" thread, and its `kinit()` function, run.
 
-The `kinit()` function is in charge of doing higher-level kernel initialization. If SMP is configured, the "kmp" thread is created, marked as wired to the first processor and marked ready.
+The `kinit()` function is in charge of doing higher-level kernel initialization. If SMP is configured, the "kmp" thread is created, marked as wired to the first processor and marked ready. The "kinit" thread then waits for this newly-created thread to exit. The "kmp" thread, which runs the `kmp()` function, does all the necessary previous work to bring up all the other processors, the application processors, and then brings them up, one at a time.
+
+When the "kmp" thread finishes its job, "kinit" creates load balancing thread for each CPU.
 
 The so-called "application CPUs", after initializing CPU-specific subsystems, also end up calling the `scheduler()` function.
