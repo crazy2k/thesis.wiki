@@ -8,7 +8,7 @@ When the Multiboot-compliant GRUB makes the jump to our code, our machine has a 
 
 Once that is done, `cpuid` instruction is used to check whether the processor supports Page Size Extension (PSE). Depending on that, a different routine is called to create the fill the page directory and page tables and then enable paging. With paging enabled, stack is prepared in order to start calling C functions with specific parameters. The first function is `arch_pre_main()` (located in `kernel/arch/ia32/src/ia32.c`), which does x86-specific initialization (mainly, parse multiboot information and extract whatever is necessary). After that, everything's ready to call function `main_bsp()` (in `kernel/generic/src/main/main.c`) which is where all architecture dependent code jumps to, and is in charge of calculating the address for a new stack and then switch to it.
 
-When the switch is done, code in function `main_bsp_separated_stack()` starts executing. Here, the first thing that is done is initialize the THE structure. This structure is located at the base address of every kernel stack and contains information such as whether preemption is enabled and what are the current CPU, thread, task and address space. After this, kernel version is printed, some information is logged and then all kernel subsystems are initialized. The following are some of the most notable and are initialized in the order they are listed:
+When the switch is done, code in function `main_bsp_separated_stack()` starts executing. Here, the first thing that is done is initialize the THE structure. This structure is located at the base address of every kernel stack and contains information such as whether preemption is enabled and what are the current CPU, thread, task and address space. After this, kernel version is printed, some information is logged and then all kernel subsystems are initialized (by calling each subsystem's `<subsystem>_init()` function). The following are some of the most notable and are initialized in the order they are listed:
 
 1. Kernel console (if configured)
 2. Exception handling
@@ -20,4 +20,8 @@ When the switch is done, code in function `main_bsp_separated_stack()` starts ex
 8. Thread
 9. IPC
 
-After all this initalization, a kernel task is created and a thread (the `kinit` thread) is created within it. Finally, `scheduler()` is called and consequently the `kinit` thread should start running.
+Right after that, a task named "kernel", whose associated address space is the kernel space, is created and then a thread belonging to that task is created too. This thread's name is "kinit" and will be in charge of running the `kinit()` function. Once the "kinit" thread is created, its state is switched to `Ready` (via de `thread_ready()` function) and the `scheduler()` function is called. This will make the "kinit" thread, and its `kinit()` function, run.
+
+The `kinit()` function is in charge of doing higher-level kernel initialization. If SMP is configured, the "kmp" thread is created, marked as wired to the first processor and marked ready.
+
+The so-called "application CPUs", after initializing CPU-specific subsystems, also end up calling the `scheduler()` function.
