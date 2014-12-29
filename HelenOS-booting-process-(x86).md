@@ -20,10 +20,10 @@ When the switch is done, code in function `main_bsp_separated_stack()` starts ex
 8. Thread
 9. IPC
 
-Right after that, a task named "kernel", whose associated address space is the kernel space, is created and then a thread belonging to that task is created too. This thread's name is "kinit" and will be in charge of running the `kinit()` function. Once the "kinit" thread is created, its state is switched to `Ready` (via de `thread_ready()` function) and the `scheduler()` function is called. This will make the "kinit" thread, and its `kinit()` function, run.
+Right after that, a task named "kernel", whose associated address space is the kernel space, is created and then a thread belonging to that task is created too. This thread's name is "kinit" and will be in charge of running the `kinit()` function. After the "kinit" thread is created, its state is switched to `Ready` (via de `thread_ready()` function) and the `scheduler()` function is called. This call to the `scheduler()` function means the first processor, the bootstrap processor, needs no more set up: It's ready to run its first thread which will be, of course, the "kinit" thread.
 
-The `kinit()` function is in charge of doing higher-level kernel initialization. If SMP is configured, the "kmp" thread is created, marked as wired to the first processor and marked ready. The "kinit" thread then waits for this newly-created thread to exit. The "kmp" thread, which runs the `kmp()` function, does all the necessary previous work to bring up all the other processors, the application processors, and then brings them up, one at a time.
+As we said earlier, the "kinit" thread runs the `kinit()` function. This function does some higher-level kernel initialization, which includes, if SMP is configured, bringing up all the other processors, the application processors. For this, the "kmp" thread is created, marked as wired to the first processor and finally marked ready. The "kinit" thread then blocks waiting for this newly-created thread to exit. The "kmp" thread, which runs the `kmp()` function, does all the necessary previous work to bring up all the application processors, and then brings them up, one at a time.
 
-When the "kmp" thread finishes its job, "kinit" creates load balancing thread for each CPU.
+When the "kmp" thread finishes its job, "kinit" creates a load balancing thread for each CPU. 
 
 The so-called "application CPUs", after initializing CPU-specific subsystems, also end up calling the `scheduler()` function.
