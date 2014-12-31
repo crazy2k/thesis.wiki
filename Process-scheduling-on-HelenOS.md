@@ -1,5 +1,3 @@
-The [[HelenOS booting process (x86)]] article makes a high-level description of the booting process. The idea of this article is to talk a bit more about the last part of that, when the process scheduler is passed control, and about process scheduling in general in HelenOS.
+The [[HelenOS booting process (x86)]] article gives a high-level description of the booting process. At the end of it (at least, in our definition), all CPUs need no more special configuration: They are ready to start running processes. In order for this to happen, they must call the `scheduler()` function. The same is going to happen when a running thread consumes all its timeslice and consequently gets preempted.
 
-***
-
-Right after all kernel subsystems are initialized in the bootstrap CPU (by calling each subsystem's `<subsystem>_init()` function) in `main_bsp_separated_stack()`, a task named "kernel", whose associated address space is the kernel space, is created. Immediately after that, a thread belonging to that task is created. This thread's name is "kinit" and will be in charge of running the `kinit()` function. Once the "kinit" thread is created, its state is switched to `Ready` (via de `thread_ready()` function) and the `scheduler()` function is called. The so-called "application CPUs", after initializing CPU-specific subsystems, also end up calling the `scheduler()` function.
+So, what happens when `scheduler()` is invoked?
