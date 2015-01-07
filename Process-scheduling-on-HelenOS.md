@@ -6,4 +6,4 @@ The `scheduler()` function is defined in `kernel/generic/src/proc/scheduler.c`. 
 2. Another runnable thread is chosen somehow
 3. The chosen thread's context is restored and consequently the thread gets to run
 
-The very first thing this function does is disable interrupts. Then, the THE structure is inspected in order to see if a thread was running. If that's the case, this thread's lock is taken, some accounting (related to CPU cycles) is done and this thread's context is saved.
+The very first thing this function does is disable interrupts. Then, the THE structure is inspected in order to see if a thread was running. If that's the case, this thread's lock is taken, some accounting (related to CPU cycles) is done and this thread's context is saved. The macro `context_save()` (defined in `kernel/generic/include/context.h`) is invoked for that matter, and an architecture-dependent function is called to do the actual job which involves, basically, saving all important registers, including the program counter and stack pointer registers.
