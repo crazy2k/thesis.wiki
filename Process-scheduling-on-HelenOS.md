@@ -1,3 +1,7 @@
 The [[HelenOS booting process]] article gives a high-level description of the booting process. At the end of the article, all CPUs need no more special configuration: They are ready to start running threads. To signal that, they must call the `scheduler()` function. The same is going to happen when a running thread consumes all its timeslice and consequently gets preempted; `scheduler()` will have to be called to schedule a new thread on that processor. So, what happens when `scheduler()` is invoked?
 
-The `scheduler()` function is defined in `kernel/generic/src/proc/scheduler.c`. 
+The `scheduler()` function is defined in `kernel/generic/src/proc/scheduler.c`. This function's caller expects that the following takes place:
+
+1. The context of the current running thread (if any) is saved
+2. Another runnable thread is chosen somehow
+3. The chosen thread's context is restored and consequently the thread gets to run
