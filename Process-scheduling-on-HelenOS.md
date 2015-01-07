@@ -5,3 +5,5 @@ The `scheduler()` function is defined in `kernel/generic/src/proc/scheduler.c`. 
 1. The context of the current running thread (if any) is saved
 2. Another runnable thread is chosen somehow
 3. The chosen thread's context is restored and consequently the thread gets to run
+
+The very first thing this function does is disable interrupts. Then, the THE structure is inspected in order to see if a thread was running. If that's the case, this thread's lock is taken, some accounting (related to CPU cycles) is done and this thread's context is saved.
