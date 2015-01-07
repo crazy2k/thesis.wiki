@@ -6,6 +6,10 @@ The `scheduler()` function is defined in `kernel/generic/src/proc/scheduler.c`. 
 2. Another runnable thread is chosen somehow
 3. The chosen thread's context is restored and consequently the thread gets to run
 
+# Context saving
+
 The very first thing this function does is disable interrupts. Then, the THE structure is inspected in order to see whether a thread was running. If that's the case, this thread's lock is taken, some accounting (related to CPU cycles) is done and this thread's context is saved. The macro `context_save()` (defined in `kernel/generic/include/context.h`) is invoked for that matter, and an architecture-dependent function is called to do the actual job which involves, basically, saving all important registers, including the program counter and stack pointer registers. Note that, since a function ends up being called, the registers that need to be saved, besides the program counter, are those that are required by the C function calling convention, and not necessarily all registers available.
 
 After `context_save()` returns, the context is saved and, if macro `context_restore()` was invoked with this context as an argument, execution would resume immediately after the call to `context_save()`. An interesting trick is used here to make sure the `context_save()` caller and the restored thread go different paths: `context_save()` returns `1`, and `context_restore()` returns `0`. That way, it's easy to check whether we're the code that saved the context and now needs to advance with the scheduling procedure (that is, choose a new thread and restore its context) or we're the recently restored thread that just needs to keep running. Thus, code in `scheduler()` checks for `context_save()` return value and, if it's a `0`, it does some accounting, releases the thread's lock, restores interrupts and returns, making code after the `scheduler()` call run. If it's a `1`, however, scheduling procedure resumes.
+
+# The need of a new stack
