@@ -25,3 +25,5 @@ Once with the new stack, if there's a current thread, its state is checked and a
 The algorithm in `find_best_thread()` does as follows:
 
 1. If there are no ready threads in the current CPU, then the CPU goes to sleep. When an interrupt occurs, this code will wake up and loop, that is, it will check again whether there are ready threads in the current CPU. Whenever a ready threads appears, code proceeds to the next item.
+2. CPU runqueues are inspected, one at a time, and from the highest priority (runqueue 0) to the lowest (runqueue `RQ_COUNT - 1`). The first thread from the highest priority runqueue that has available threads is chosen to run. Once the thread is chosen, it's assigned a timeslice whose length is inversely proportional to its priority.
+3. The thread is returned.
