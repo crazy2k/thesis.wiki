@@ -21,3 +21,7 @@ Even though the thread's context has already been saved, we still can ruin the t
 # Finding the best thread
 
 Once with the new stack, if there's a current thread, its state is checked and appropriate action is taken depending on its state; for example, if the thread was running, it's marked as ready. When that is done, it's time to choose the thread we want to run next. The function that takes care of this is `find_best_thread()`.
+
+The algorithm in `find_best_thread()` does as follows:
+
+1. If there are no ready threads in the current CPU, then the CPU goes to sleep. When an interrupt occurs, this code will wake up and loop, that is, it will check again whether there are ready threads in the current CPU. Whenever a ready threads appears, code proceeds to the next item.
