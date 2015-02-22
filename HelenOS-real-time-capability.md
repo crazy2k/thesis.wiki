@@ -12,4 +12,5 @@ Real-time operating systems usually have unique requirements in five general are
 ***
 
 [MOR92] Kevin D. Morgan. 1992. The RTOS difference. BYTE 17, 8 (August 1992), 161-172.
+
 [STA11] William Stallings. 2011. Operating systems: internals and design principles, 7 ed. (2011)
