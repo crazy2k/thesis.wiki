@@ -1,6 +1,6 @@
 What "real-time" features does HelenOS provide? How does it compare to other operating systems? In short, how good is HelenOS as a real-time operating system?
 
-A good characterization of real-time operating systems is given in [MOR92]. The article says they usually have unique requirements in five general areas:
+Real-time operating systems usually have unique requirements in five general areas [MOR92][STA11]:
 
 * Determinism
 * Responsiveness
@@ -8,6 +8,8 @@ A good characterization of real-time operating systems is given in [MOR92]. The 
 * Reliability
 * Fail-soft operation
 
+
 ***
 
 [MOR92] Kevin D. Morgan. 1992. The RTOS difference. BYTE 17, 8 (August 1992), 161-172.
+[STA11] William Stallings. 2011. Operating systems: internals and design principles, 7 ed. (2011)
