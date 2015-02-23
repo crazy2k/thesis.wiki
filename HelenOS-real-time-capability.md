@@ -12,6 +12,10 @@ In the following pages, we are going to describe each of these and see how Helen
 
 # Determinism
 
+An important requirement for real-time operating systems is determinism, that is, their ability to perform operations within very specific time constraints. In theory, determinism can be taken to the extent that the system performs the same operation in the same amount of time, every time: This is called a fully deterministic system. Of course, this is a very difficult (if impossible, in practice) requirement to comply with, and usually an upper bound, which can be a hard to respect too, is enough.
+
+A more thorough analysis can be found in the bibliography, but the importance of determinism for a real-time operating system can be summarized as follows: How else, if it can't assure how much time its own operations will take, can the operating system assure some task will be scheduled according to its time constraints?
+
 # Responsiveness
 
 # User control
