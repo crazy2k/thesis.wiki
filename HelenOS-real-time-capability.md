@@ -8,6 +8,17 @@ Real-time operating systems usually have unique requirements in five general are
 * Reliability
 * Fail-soft operation
 
+In the following pages, we are going to describe each of these and see how HelenOS responds to the requirements.
+
+# Determinism
+
+# Responsiveness
+
+# User control
+
+# Reliability
+
+# Fail-soft operation
 
 ***
 
