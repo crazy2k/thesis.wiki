@@ -1,0 +1,1 @@
+Probably the main difference between real-time and non-real-time operating systems is the strict requirements when it comes to asynchronous events servicing.
