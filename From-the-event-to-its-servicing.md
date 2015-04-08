@@ -10,4 +10,4 @@ Once an event occurs, the following takes place:
  * Save general purpose registers and segment registers
  * Change data segment registers to kernel data segment selector
  * Call the `exc_dispatch()` function
-4. **Call the specific *exception handler* for the interrupt.** The `exc_dispatch()` function is in charge of calling the appropriate handler for the interrupt, but, before that, this function does some accounting involving the current thread and current CPU when applicable. This means that there's some locking involved here, but *spinlocks* are used in order not to block. After that, the specific handler is finally called.
+4. **Specific *exception handler* for the interrupt is called.** The `exc_dispatch()` function is in charge of calling the appropriate handler for the interrupt, but, before that, this function does some accounting involving the current thread and current CPU when applicable. This means that there's some locking involved here, but *spinlocks* are used in order not to block. After that, the specific handler is finally called.
